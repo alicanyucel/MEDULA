@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Ali Can\\source\\repos\\MEDULA\\MEDULA\\MEDULA.Domain\\MEDULA.Domain.csproj": {}
+    "C:\\Users\\Ali Can\\source\\repos\\MEDULAGuncel\\MEDULA.Domain\\MEDULA.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Ali Can\\source\\repos\\MEDULA\\MEDULA\\MEDULA.Domain\\MEDULA.Domain.csproj": {
+    "C:\\Users\\Ali Can\\source\\repos\\MEDULAGuncel\\MEDULA.Domain\\MEDULA.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Ali Can\\source\\repos\\MEDULA\\MEDULA\\MEDULA.Domain\\MEDULA.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Ali Can\\source\\repos\\MEDULAGuncel\\MEDULA.Domain\\MEDULA.Domain.csproj",
         "projectName": "MEDULA.Domain",
-        "projectPath": "C:\\Users\\Ali Can\\source\\repos\\MEDULA\\MEDULA\\MEDULA.Domain\\MEDULA.Domain.csproj",
+        "projectPath": "C:\\Users\\Ali Can\\source\\repos\\MEDULAGuncel\\MEDULA.Domain\\MEDULA.Domain.csproj",
         "packagesPath": "C:\\Users\\Ali Can\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Ali Can\\source\\repos\\MEDULA\\MEDULA\\MEDULA.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Ali Can\\source\\repos\\MEDULAGuncel\\MEDULA.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 25.1\\Components\\Offline Packages",

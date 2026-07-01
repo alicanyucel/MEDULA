@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MEDULA.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89ff15efc0733a35127a500ce2de93f4177c87ea")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec7fc60ae219f78d9fb486c3952c5c20aefc0861")]
 [assembly: System.Reflection.AssemblyProductAttribute("MEDULA.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MEDULA.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
